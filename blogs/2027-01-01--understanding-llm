@@ -1,0 +1,24 @@
+---
+date: 2027-01-01
+topics: [llm, transformer, attention, reinforcement-learning, inference]
+day: 31
+---
+
+# Day 31 – Understanding the Big Picture of LLMs
+
+## ✅ What I Worked On
+- Reviewed tokenization, attention, Encoder vs. Decoder, and inference.
+- Simplified the LLM lifecycle.
+- Compared rewriting models with chatbots.
+
+## 📚 What I Learned
+- How tokenization, embeddings, and attention process text.
+- The roles of Pre-training, SFT, RL, and RLVR.
+- Why chat corrections don't permanently update model weights.
+
+## ❌ Blockers
+- Understanding the math behind attention and weight updates.
+- Deciding whether to improve Formalizer or build a LoRA-based chatbot.
+
+## 🧠 Reflection
+- I now understand the big picture of LLMs. My next goal is to understand the deeper mechanics step by step without rushing into complex math or GPU tools.
